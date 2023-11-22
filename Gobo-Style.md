@@ -66,7 +66,7 @@ GML provides alternative forms for certain symbols. Gobo standardizes these symb
 | `==`, `=`, `:=`| `==` or `=` depending on context|
 | `!=`, `<>` | `!=`|
 | `and`, `&&` | `&&`|
-| `or`, `||` | `||`|
+| `or`, `\|\|` | `\|\|`|
 | `xor`, `^^` | `^^`|
 |`not`, `!` | `!`|
 | `!=`, `<>` | `!=`|
