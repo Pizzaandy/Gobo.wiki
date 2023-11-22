@@ -18,7 +18,7 @@ if true return
 
 // after
 if (true) {
-	return;
+    return;
 }
 ```
 
