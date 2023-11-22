@@ -45,10 +45,11 @@ call(
     w_____________
 )
 
-// break on last argument
-call(x____________, y___________, method({closure: self}), function() {
+// break on last argument in method()
+call(x____________, y___________, method({closure: self}, function() {
     return;
-});
+}));
+
 ``` 
 
 
