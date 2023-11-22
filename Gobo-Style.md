@@ -1,5 +1,3 @@
-# Gobo Style
-
 Gobo focuses on readability, consistent formatting, and reducing Git diffs. The code style is designed with these goals in mind.
 
 ## The basics
