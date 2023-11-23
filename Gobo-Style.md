@@ -84,17 +84,6 @@ call(,,);
 call(undefined, undefined, undefined);
 ```
 
-## Struct keys
-Keys in GML structs can be written as identifiers (`key: 1`) or strings (`"key": 1`). 
-Gobo prefers identifiers as long as the key does not contain whitespace:
-```js
-// before
-var struct = {"key": 1, "key with spaces": 2};
-
-// after
-var struct = {key: 1, "key with spaces": 2};
-```
-
 ## Redundant parentheses
 Gobo removes redundant parentheses around expressions:
 ```js
