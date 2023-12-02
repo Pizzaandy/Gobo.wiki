@@ -27,7 +27,7 @@ Gobo attempts to preserve empty lines between statements, following these rules:
 - Multiple empty lines are collapsed into a single empty line.
 - Empty lines at the start and end of blocks (and whole files) are removed.
 - Files always end with a single newline.
-- Top-level functions and static functions in a constructor are always surrounded by empty lines.
+- Top-level functions and static functions are always surrounded by empty lines.
 
 
 Gobo currently enforces Unix line endings (`\n`), but this is subject to change.
@@ -55,7 +55,7 @@ call(x____________, y___________, method({closure: self}, function() {
 
 ## Comments
 Gobo tries to ensure that one space exists between a comment and its surrounding variables or keywords.
-For single line comments, Gobo adds a space after `//` if one does not exist. Otherwise, Gobo does not format comment contents (JSDoc comment formatting will be considered in the future).
+Gobo does not format comment contents, but JSDoc comment formatting may be considered in the future.
 
 
 ## Operators and Braces
@@ -91,6 +91,12 @@ Gobo removes redundant parentheses around expressions:
 var foo = ( (((a + b))) + c );
 
 // after
-var foo = ((a + b) + c);
+var foo = (a + b) + c;
 ```
-Note that this feature can sometimes change comment placement in undesirable ways. Use `// fmt-ignore` on statements where comments on redundant parentheses are needed.
+
+## Ignored code
+Use `// fmt-ignore` to prevent Gobo from formatting a piece of code.
+```js
+// fmt-ignore
+x := begin/*I like my structs this way*/end
+```
