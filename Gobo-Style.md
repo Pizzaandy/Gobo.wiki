@@ -98,5 +98,14 @@ var foo = (a + b) + c;
 Use `// fmt-ignore` to prevent Gobo from formatting a piece of code.
 ```js
 // fmt-ignore
-x := begin/*I like my structs this way*/end
+x := begin /*I like my structs this way*/ end
+```
+If your code ~~abuses~~ uses unhygienic macros, place the macros inside a block starting with `// fmt-ignore`
+```js
+// fmt-ignore
+{
+    ABUSE_MACROS 
+    TO_YOUR_HEARTS
+    DESIRE
+}
 ```
