@@ -30,7 +30,7 @@ Gobo attempts to preserve empty lines between statements, following these rules:
 - Top-level functions and static functions are always surrounded by empty lines.
 
 
-Gobo currently enforces Unix line endings (`\n`), but this is subject to change.
+Gobo enforces LF line endings (`\n`).
 
 ## Line wrapping
 By default, Gobo attempts to print expressions and statements in a single line if they fit. This goes for function calls, structs, arrays, and comma-separated `var`/`static`/`globalvar` declarations.  Blocks are never printed on a single line unless they are empty.
