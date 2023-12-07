@@ -57,7 +57,7 @@ call(x____________, y___________, method({closure: self}, function() {
 Gobo tries to ensure that one space exists between a comment and its surrounding variables or keywords. 
 
 If `formatComments` is set to `true`, Gobo will modify comment contents in the following ways:
-- Add one space before the first non-slash character of a single-line comment.
+- Add one space before the first non-slash character of a single-line comment if it does not exist.
 - ~~Identify and format JSDoc comments~~ (coming soon!)
 
 ## Operators and Braces
@@ -102,12 +102,15 @@ Use `// fmt-ignore` to prevent Gobo from formatting a piece of code.
 // fmt-ignore
 x := begin /*I like my structs this way*/ end
 ```
-If your code ~~abuses~~ uses unhygienic macros, place the macros inside a block starting with `// fmt-ignore`
+If your code ~~abuses~~ uses unhygienic macros, place them inside a block starting with `// fmt-ignore` to preserve them.
 ```js
 // fmt-ignore
 {
     ABUSE_MACROS 
-    TO_YOUR_HEARTS
-    DESIRE
+    IN_THIS
+    BLOCK
 }
+
+OTHERWISE_I_WILL;
+ADD_SEMICOLONS;
 ```
