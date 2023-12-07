@@ -55,7 +55,10 @@ call(x____________, y___________, method({closure: self}, function() {
 
 ## Comments
 Gobo tries to ensure that one space exists between a comment and its surrounding variables or keywords.
-Gobo does not format comment contents, but JSDoc comment formatting may be considered in the future.
+
+Gobo adds one space after the start of a single-line comment if the first non-slash character is alphabetic or `@`.
+
+Gobo currently does not format multiline comments, but JSDoc comment formatting may be considered in the future.
 
 
 ## Operators and Braces
