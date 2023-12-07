@@ -1,4 +1,4 @@
-Add a `.goborc.json` file to the root of your project's directory to apply configuration settings to your entire project.
+Add a `.goborc.json` file to the root of your project's directory to apply configuration settings to your project.
 
 Example:
 
