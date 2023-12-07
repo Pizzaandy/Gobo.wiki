@@ -1,8 +1,8 @@
 Gobo focuses on readability, consistent formatting, and reducing Git diffs. The code style is designed with these goals in mind.
 
 ## The basics
-- 90 characters per line (if possible)
-- 4 space indentation
+- 90 characters per line (by default)
+- 4 space indentation (by default)
 - [1TBS](https://en.wikipedia.org/wiki/Indentation_style#Variant:_1TBS_(OTBS)) brace style
 - Semicolons at the end of:
 	- Assignments
