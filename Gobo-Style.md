@@ -88,13 +88,13 @@ call(undefined, undefined, undefined);
 ```
 
 ## Redundant parentheses
-Gobo removes redundant parentheses around expressions:
+Gobo removes redundant parentheses around certain expressions:
 ```js
 // before
-var foo = ( (((a + b))) + c );
+var foo = ( -(((a + b))) + -(c) );
 
 // after
-var foo = (a + b) + c;
+var foo = (-(a + b) + -c);
 ```
 
 ## Ignored code
