@@ -6,8 +6,8 @@ Example:
 {
     "width": 90,
     "tabWidth": 4,
-    "useTabs": false,
-    "formatComments": false
+    "useTabs": true,
+    "formatComments": true
 }
 ```
 
@@ -16,6 +16,6 @@ The following configuration options are available:
 | Setting  | Default | Description |
 | -------- | ------- | ----------- |
 | `width`  | `90` | The line length that the formatter will wrap on. |
-| `useTabs`  | `false`  | Whether to indent with tabs instead of spaces. |
+| `useTabs`  | `true`  | Whether to indent with tabs instead of spaces. |
 | `tabWidth`  | `4`  | The number of spaces per indentation level (ignored if `useTabs = true`). |
-| `formatComments`  | `false`  | Whether to format the content of comments. |
+| `formatComments`  | `true`  | Whether to format the content of comments. |
