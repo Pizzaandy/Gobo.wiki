@@ -17,5 +17,5 @@ The following configuration options are available:
 | -------- | ------- | ----------- |
 | `width`  | `90` | The line length that the formatter will wrap on. |
 | `useTabs`  | `true`  | Whether to indent with tabs instead of spaces. |
-| `tabWidth`  | `4`  | The number of spaces per indentation level (ignored if `useTabs = true`). |
+| `tabWidth`  | `4`  | The number of spaces per indentation level. If `useTabs = true`, this value is used to determine line length. |
 | `formatComments`  | `true`  | Whether to format the content of comments. |
