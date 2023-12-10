@@ -93,7 +93,7 @@ Gobo removes redundant parentheses around certain expressions:
 var foo = ( -(((a + b))) + -(c) );
 
 // after
-var foo = (-(a + b) + -c);
+var foo = -(a + b) + -c;
 ```
 
 ## Ignored code
