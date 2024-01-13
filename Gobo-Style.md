@@ -102,7 +102,7 @@ Write `// fmt-ignore` above a piece of code to prevent Gobo from formatting it.
 // fmt-ignore
 x := begin /*I like my structs this way*/ end
 ```
-If your code ~~abuses~~ uses unhygienic macros, place them inside a block starting with `// fmt-ignore` to preserve them.
+If your code requires expanded macros to be valid, place the macros inside a block starting with `// fmt-ignore` to preserve them.
 ```js
 // fmt-ignore
 {
