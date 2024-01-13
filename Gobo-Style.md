@@ -11,6 +11,14 @@ Gobo focuses on readability, consistent formatting, and reducing Git diffs. The 
 	- Control flow statements (i.e. `return`, `throw`, etc.)
     - Expression statements (any expression that is not part of a statement)
 
+```js
+x = 123;
+function_call();
+x++;
+--y;
+foo;
+```
+
 ## Control flow structures
 Control flow structures like `if`, `with` and `repeat` are always formatted with parentheses and braces:
 ```js
