@@ -9,6 +9,7 @@ Gobo focuses on readability, consistent formatting, and reducing Git diffs. The 
 	- Function calls
 	- Increment/decrement statements (i.e. `x++`)
 	- Control flow statements (i.e. `return`, `throw`, etc.)
+    - Expression statements (any expression that is not part of a statement)
 
 ## Control flow structures
 Control flow structures like `if`, `with` and `repeat` are always formatted with parentheses and braces:
