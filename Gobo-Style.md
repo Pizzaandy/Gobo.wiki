@@ -12,8 +12,9 @@ Gobo focuses on readability, consistent formatting, and reducing Git diffs. The 
     - Expression statements (any expression that is not part of a statement)
 
 ```js
+// semicolon behavior
 x = 123;
-function_call();
+call();
 x++;
 --y;
 foo;
@@ -63,6 +64,8 @@ call(x____________, y___________, method({closure: self}, function() {
 
 
 ## Comments
+_Warning: This behavior is subject to change!_
+
 Gobo tries to ensure that one space exists between a comment and its surrounding variables or keywords. 
 
 If `formatComments` is set to `true`, Gobo will modify comment contents in the following ways:
