@@ -75,7 +75,7 @@ If `formatComments` is set to `true`, Gobo will modify comment contents in the f
 ## Operators and Braces
 GML provides alternative forms for certain symbols. Gobo standardizes these symbols according to the following table:
 
-| Operators| Preferred Form|
+| Symbol| Preferred Form|
 | ----------- | ----------- |
 | `==`, `=`, `:=`| `==` or `=` depending on context|
 | `!=`, `<>` | `!=`|
