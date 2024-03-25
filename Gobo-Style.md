@@ -66,11 +66,7 @@ call(x____________, y___________, method({closure: self}, function() {
 ## Comments
 _Warning: This behavior is subject to change!_
 
-Gobo tries to ensure that one space exists between a comment and its surrounding variables or keywords. 
-
-If `formatComments` is set to `true`, Gobo will modify comment contents in the following ways:
-- Add one space before the first non-slash character of a single-line comment if it does not exist.
-- ~~Identify and format JSDoc comments~~ (coming soon!)
+Gobo currently does not format the content of comments. JSDoc comment formatting may be added in the future.
 
 ## Operators and Braces
 GML provides alternative forms for certain symbols. Gobo standardizes these symbols according to the following table:
@@ -89,7 +85,7 @@ GML provides alternative forms for certain symbols. Gobo standardizes these symb
 |`mod`, `%` | `%`|
 
 ## Empty arguments
-In GML, empty arguments are implicitly passed to functions as `undefined`. Gobo enforces one space or newline after every comma:
+In GML, empty arguments are implicitly passed to functions as `undefined`. Gobo enforces one space or newline after every comma to emphasize this and prevent accidents:
 ```js
 // before
 call(,,);
