@@ -114,7 +114,9 @@ Write `// fmt-ignore` above a piece of code to prevent Gobo from formatting it.
 // fmt-ignore
 x := begin /*I like my structs this way*/ end
 ```
-If your code ~~abuses macros~~ requires expanded macros to be valid, place the macros inside a block starting with `// fmt-ignore` to preserve them.
+If your code ~~abuses macros~~ requires expanded macros to be valid, place the macros inside a block starting with `// fmt-ignore` to preserve them. 
+
+Note that the ignored code must still be valid GML.
 ```js
 // fmt-ignore
 {
@@ -125,4 +127,10 @@ If your code ~~abuses macros~~ requires expanded macros to be valid, place the m
 
 OTHERWISE_I_WILL;
 ADD_SEMICOLONS;
+
+// fmt-ignore
+{
+    // Won't work!
+    invalid_syntax(
+}
 ```
