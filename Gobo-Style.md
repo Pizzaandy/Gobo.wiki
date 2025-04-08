@@ -85,13 +85,13 @@ GML provides alternative forms for certain symbols. Gobo standardizes these symb
 |`mod`, `%` | `%`|
 
 ## Empty arguments
-In GML, empty arguments are implicitly passed to functions as `undefined`. Gobo enforces one space or newline after every comma to emphasize this and prevent accidents:
+In GML, empty arguments are implicitly passed to functions as `undefined`. Gobo trims the whitespace space between commas while enforcing a space before each non-empty argument.
 ```js
 // before
-call(,,);
+call(,,foo,);
 
 // after
-call(, , );
+call(,, foo,);
 ```
 
 ## Redundant parentheses
